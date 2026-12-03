@@ -4,6 +4,12 @@ All notable changes to this project are documented here, in the [Keep a Changelo
 
 ## [Unreleased]
 
+### Security
+
+- Require `filelock` 4.2.1 or newer in the 4.x series for fixes to lock-file
+  handling. Managed installations that pin dependencies must update their
+  `filelock` pin when updating `chitra-monitor`.
+
 ### Fixed
 
 - Preserve each Amp record's client version when a bound thread spans releases,
